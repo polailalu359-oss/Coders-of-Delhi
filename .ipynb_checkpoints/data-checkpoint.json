@@ -1,0 +1,19 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "role": "Data Scientist"
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "role": "ML Engineer"
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "role": "Data Analyst"
+    }
+  ]
+}
